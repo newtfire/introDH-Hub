@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<day number="14" date="1858-08-23">
+    <coder name="Dr. B" username="ebb"/>
+    <!--ebb: This is an XML comment! 
+        I'm deleting the labels because we are converting that info to an attribute.-->
+    <date>August 23,1858.</date>
+    <context>It rained very hard at Newfoundland from midnight until 6 A.M.</context>
+
+    <comm hour="8" minute="09">
+        <tranInfo from="NF" to="VN">Newfoundland to Valentia.</tranInfo>
+        <message>Your currents very irregular. Repeat.</message>
+    </comm>
+
+    <comm><tranInfo>Valentia to Newfoundland.</tranInfo> Sent 10.52 A.M.—<message>Signals weak. Will
+            you take message from <person>Lord Mayor</person>?</message>
+    </comm>
+
+    <comm>Newfoundland to Valentia. Sent 10.57 A.M.—“Yes, send little faster and better.”</comm>
+
+    <comm>Valentia to Newfoundland. Sent 11.13 A.M.-—“Give ‘understand’ every twenty words.”
+        .</comm>
+
+    <comm>Newfoundland In Valentia. Sent 11.18 A.M.—“All right. Send much faster.” Sent 11.52
+        A.M.—“Understand faster.”</comm>
+    <context> [Testing nearly the whole of the day at Valentia.]</context>
+</day>
